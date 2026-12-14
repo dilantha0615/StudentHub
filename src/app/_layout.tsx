@@ -10,11 +10,7 @@ export default function RootLayout() {
           title: "Home",
           headerShown: false,
           tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons
-              name="home"
-              size={24}
-              Color={color ?? "blue"}
-            />
+            <MaterialCommunityIcons name="home" size={24} Color={color} />
           ),
         }}
       />
@@ -23,11 +19,7 @@ export default function RootLayout() {
         options={{
           title: "Live Clock",
           tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons
-              name="clock"
-              size={24}
-              Color={color ?? "blue"}
-            />
+            <MaterialCommunityIcons name="clock" size={24} Color={color} />
           ),
         }}
       />
