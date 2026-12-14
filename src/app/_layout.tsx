@@ -8,9 +8,13 @@ export default function RootLayout() {
         name="(home)"
         options={{
           title: "Home",
-          headerShown: false, // Hidden because the Stack inside will have its own header
+          headerShown: false,
           tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="home" size={24} color={color} />
+            <MaterialCommunityIcons
+              name="home"
+              size={24}
+              Color={color ?? "blue"}
+            />
           ),
         }}
       />
@@ -19,7 +23,11 @@ export default function RootLayout() {
         options={{
           title: "Live Clock",
           tabBarIcon: ({ color }) => (
-            <MaterialCommunityIcons name="clock" size={24} color={color} />
+            <MaterialCommunityIcons
+              name="clock"
+              size={24}
+              Color={color ?? "blue"}
+            />
           ),
         }}
       />
